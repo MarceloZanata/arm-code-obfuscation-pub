@@ -1,7 +1,7 @@
 referencias/
 projeto_pub.txt
 *.pdf
-
+.vscode/
 # Ambiente local (ferramentas extraídas sem root)
 opt/
 pkg_cache/
