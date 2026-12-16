@@ -1,0 +1,15 @@
+referencias/
+projeto_pub.txt
+*.pdf
+
+# Ambiente local (ferramentas extraídas sem root)
+opt/
+pkg_cache/
+venv/
+cookies.txt
+
+# Artefatos de teste
+workspace_test/*.o
+workspace_test/*.ll
+workspace_test/*_arm64*
+workspace_test/obf_test
