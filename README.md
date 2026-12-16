@@ -4,9 +4,6 @@ Configuração e artefatos do projeto de Iniciação Científica (PUB 2025-2026/
 **"Análise de Técnicas de Obfuscação de Código em Arquiteturas ARM"** —
 Responsável: Profª. Drª. Sarita Mazzini Bruschi (SSC/ICMC/USP).
 
-- Proposta: `Projeto PUB Obfuscacao_ARM.pdf`
-- Texto extraído: `projeto_pub.txt` (via `pdftotext`)
-
 ---
 
 ## 🛠️ Ambiente
@@ -98,7 +95,6 @@ a cópia anotada é criada em diretório temporário.
 
 ## 📁 Estrutura
 
-- `projeto_pub.txt` — proposta extraída do PDF
 - `env.sh` — ativa o ambiente (PATH/LD_LIBRARY_PATH locais)
 - `obfuscar.sh` — pipeline de obfuscação xollvm → ARM64 → QEMU
 - `tools/` — plugin de obfuscação (xollvm)
@@ -106,4 +102,3 @@ a cópia anotada é criada em diretório temporário.
 - `venv/` — bibliotecas Python de análise binária
 - `source_code/` — programas de teste em C (Fase 2 do projeto)
 - `workspace_test/` — artefatos de teste (ignorado pelo git)
-- `referencias/` — artigos da taxonomia de Collberg et al. e afins (ignorado)
